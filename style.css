@@ -1,0 +1,68 @@
+*{
+    box-sizing: border-box;
+}
+
+body{
+    background-color: antiquewhite;
+    margin: 0;
+}
+
+main{
+    max-width: 1000px;
+    width: 80%;
+    margin: auto;
+    background-color: brown;
+    color: aliceblue;
+    padding: 10px;
+}
+nav ul{
+    display: grid;
+    grid-template-columns:  150px 150px 150px;
+    text-align: center;
+    list-style-type: none ;
+    gap: 3px;
+    padding: 0;
+}
+nav ul li{
+    background-color: crimson;
+}
+nav ul li a {
+    text-decoration: none;
+    background-color:green;
+}
+nav ul li:hover{
+    background-color: blueviolet;
+}
+/* position: static|static|fixed|sticky|relative|absolute|*/
+nav{
+    position:fixed;
+    top:0;
+    left: 0;
+    right: 0;
+
+}
+
+#szoveg{
+    position: relative;
+    
+}
+
+#iksz{
+    color: chocolate;
+    font-weight: bold;
+    font-size: 50px;
+    position: absolute;
+    bottom: 0px;
+    right: 0px;
+
+}
+
+.kosar{
+    position: relative;
+    width: 50px;
+}
+.szam{
+    position:absolute;
+    top: -10px;
+    right: -10px;
+}
